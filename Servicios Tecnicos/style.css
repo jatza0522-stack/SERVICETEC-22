@@ -1,0 +1,462 @@
+:root {
+    --primario: #0f2942;
+    --secundario: #1b4965;
+    --acento: #0284c7;
+    --fondo: #e8eef5;
+    --blanco: #ffffff;
+    --suave: #f8fafc;
+    --texto: #0f172a;
+    --gris: #475569;
+    --borde: #cbd5e1;
+    --borde-oscuro: #94a3b8;
+    --sombra: 0 8px 24px rgba(15, 41, 66, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.55;
+}
+
+.contenedor {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 18px;
+}
+
+.cuerpo-principal {
+    padding: 24px 18px 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* ================= MARCOS COMERCIALES DEFINIDOS ================= */
+.marco-tarjeta {
+    background-color: var(--blanco);
+    border: 1.5px solid var(--borde);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: var(--sombra);
+}
+
+.insignia {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--acento);
+    background-color: #e0f2fe;
+    border: 1px solid #bae6fd;
+    padding: 3px 9px;
+    border-radius: 5px;
+    margin-bottom: 6px;
+}
+
+/* ================= 1. CABECERA (instituto.jpg ARRIBA A LA IZQUIERDA) ================= */
+.cabecera-banda {
+    background: linear-gradient(135deg, var(--primario) 0%, var(--secundario) 100%);
+    padding: 22px 0;
+    border-bottom: 4px solid var(--acento);
+}
+
+.cabecera-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-superior {
+    width: 102px;
+    height: 102px;
+    object-fit: contain;
+    background-color: var(--suave);
+    border: 1.5px solid var(--borde-oscuro);
+    border-radius: 12px;
+    padding: 6px;
+    flex-shrink: 0;
+}
+
+.cabecera-texto h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primario);
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.presentacion-autor {
+    font-size: 0.96rem;
+    color: var(--gris);
+}
+
+.presentacion-autor strong {
+    color: var(--texto);
+}
+
+/* ================= 2. CONTACTO + captura de pantalla.jpg ================= */
+.bloque-contacto {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    border-left: 5px solid var(--primario);
+}
+
+.marco-foto-perfil {
+    padding: 5px;
+    background-color: var(--suave);
+    border: 1.5px solid var(--borde-oscuro);
+    border-radius: 14px;
+    flex-shrink: 0;
+}
+
+.foto-perfil {
+    width: 124px;
+    height: 124px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 10px;
+    display: block;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.03);
+}
+
+.info-contacto {
+    flex: 1;
+}
+
+.info-contacto h2 {
+    font-size: 1.32rem;
+    color: var(--primario);
+    margin-bottom: 4px;
+}
+
+.descripcion-contacto {
+    font-size: 0.92rem;
+    color: var(--gris);
+    margin-bottom: 14px;
+}
+
+.canales-contacto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.canal-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--texto);
+    background-color: var(--suave);
+    border: 1.5px solid var(--borde);
+    border-radius: 10px;
+    padding: 11px 14px;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.canal-item:hover {
+    border-color: var(--acento);
+    background-color: #f0f9ff;
+    transform: translateY(-2px);
+}
+
+.canal-item i {
+    font-size: 1.2rem;
+    color: var(--acento);
+    flex-shrink: 0;
+}
+
+.canal-item small {
+    display: block;
+    font-size: 0.74rem;
+    color: var(--gris);
+}
+
+.canal-item strong {
+    font-size: 0.94rem;
+    color: var(--primario);
+    word-break: break-word;
+}
+
+/* ================= 3. MARCOS DE SERVICIOS E IMÁGENES ================= */
+.cabecera-seccion {
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    border-bottom: 1.5px solid var(--borde);
+}
+
+.cabecera-seccion h2 {
+    font-size: 1.32rem;
+    color: var(--primario);
+}
+
+.cabecera-seccion p {
+    font-size: 0.9rem;
+    color: var(--gris);
+}
+
+.rejilla-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.ficha-servicio {
+    background-color: var(--suave);
+    border: 1.5px solid var(--borde);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.ficha-servicio:hover {
+    transform: translateY(-3px);
+    border-color: var(--borde-oscuro);
+}
+
+.ficha-imagen {
+    width: 100%;
+    height: 195px;
+    background-color: #dbe3ec;
+    border-bottom: 1.5px solid var(--borde);
+    overflow: hidden;
+}
+
+.ficha-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.ficha-servicio:hover .ficha-imagen img {
+    transform: scale(1.03);
+}
+
+.ficha-texto {
+    padding: 15px 16px;
+}
+
+.ficha-texto h3 {
+    font-size: 1.06rem;
+    color: var(--primario);
+    margin-bottom: 5px;
+}
+
+.ficha-texto p {
+    font-size: 0.89rem;
+    color: var(--gris);
+}
+
+/* ================= 4. CIERRE Y REDES SOCIALES AL FINAL ================= */
+.bloque-cierre {
+    border-top: 4px solid var(--primario);
+}
+
+.acciones-rapidas {
+    text-align: center;
+}
+
+.acciones-rapidas h3 {
+    font-size: 1.22rem;
+    color: var(--primario);
+    margin-bottom: 4px;
+}
+
+.acciones-rapidas p {
+    font-size: 0.9rem;
+    color: var(--gris);
+    margin-bottom: 14px;
+}
+
+.botones-accion {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn-accion {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn-accion:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06);
+}
+
+.btn-wa {
+    background-color: #15803d;
+    color: var(--blanco);
+}
+
+.btn-correo {
+    background-color: var(--primario);
+    color: var(--blanco);
+}
+
+.estado-copia {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #15803d;
+    min-height: 18px;
+}
+
+.separador-cierre {
+    border-top: 1.5px solid var(--borde);
+    margin: 20px 0 16px;
+}
+
+.zona-redes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.subtitulo-redes {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gris);
+}
+
+.redes-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-red {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 11px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--blanco);
+    text-decoration: none;
+    border-radius: 6px;
+    border: 1px solid rgba(0, 0, 0, 0.14);
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn-red i {
+    font-size: 0.9rem;
+}
+
+.btn-red:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+}
+
+.red-youtube {
+    background-color: #dc2626;
+}
+
+.red-facebook {
+    background-color: #1877f2;
+}
+
+.red-instagram {
+    background: linear-gradient(45deg, #d62976, #fa7e1e);
+}
+
+.red-tiktok {
+    background-color: #111827;
+}
+
+/* ================= MODAL ================= */
+.visor-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    background-color: rgba(10, 20, 35, 0.88);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.visor-imagen {
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 8px;
+    border: 2px solid var(--blanco);
+}
+
+.visor-texto {
+    color: var(--blanco);
+    margin-top: 10px;
+    font-size: 0.94rem;
+}
+
+.visor-cerrar {
+    position: absolute;
+    top: 16px;
+    right: 26px;
+    color: var(--blanco);
+    font-size: 36px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ================= PIE DE PÁGINA ================= */
+.pie-pagina {
+    background-color: var(--primario);
+    color: #cbd5e1;
+    text-align: center;
+    padding: 18px 0;
+    font-size: 0.88rem;
+}
+
+.pie-pagina strong {
+    color: var(--blanco);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 700px) {
+    .cabecera-box,
+    .bloque-contacto {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .canal-item {
+        justify-content: center;
+        text-align: left;
+    }
+}

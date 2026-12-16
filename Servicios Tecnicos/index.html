@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios Técnicos Profesionales | Javier Del Castillo Payhua</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. CABECERA: LOGO instituto.jpg ARRIBA A LA IZQUIERDA + TÍTULO -->
+    <header class="cabecera-banda">
+        <div class="contenedor">
+            <div class="marco-tarjeta cabecera-box">
+                <img src="instituto.jpg" alt="Logo del Instituto" class="logo-superior">
+                <div class="cabecera-texto">
+                    <span class="insignia">Portafolio Técnico &amp; Servicios</span>
+                    <h1>Servicios Técnicos Profesionales</h1>
+                    <p class="presentacion-autor">
+                        Presentado por: <strong>Javier Del Castillo Payhua</strong> — Técnico en curso en Desarrollo de Sistemas de Información/Servicos Generales
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="contenedor cuerpo-principal">
+
+        <!-- 2. PERFIL + CONTACTO: Captura de pantalla.png JUNTO A TELÉFONO Y CORREO -->
+        <section class="marco-tarjeta bloque-contacto" aria-label="Perfil y contacto directo">
+            <div class="marco-foto-perfil">
+                <img src="perfil.png" alt="Javier Del Castillo Payhua" class="foto-perfil img-ampliable">
+            </div>
+
+            <div class="info-contacto">
+                <span class="insignia">Contacto Directo</span>
+                <h2>Javier Del Castillo Payhua</h2>
+                <p class="descripcion-contacto">
+                    Atención personalizada para soporte técnico, soluciones digitales y trabajos en drywall, ademas cotizaciones en servicios a domicilio.
+                </p>
+
+                <div class="canales-contacto">
+                    <a href="tel:+51981472591" class="canal-item">
+                        <i class="bi bi-telephone-fill"></i>
+                        <div>
+                            <small>Teléfono</small>
+                            <strong>981 472 591</strong>
+                        </div>
+                    </a>
+
+                    <a href="mailto:jatza0522@gmail.com" class="canal-item">
+                        <i class="bi bi-envelope-fill"></i>
+                        <div>
+                            <small>Correo electrónico</small>
+                            <strong>jatza0522@gmail.com</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. MARCOS SEPARADOS DE IMÁGENES Y SERVICIOS -->
+        <section class="marco-tarjeta bloque-servicios" aria-label="Servicios y trabajos">
+            <div class="cabecera-seccion">
+                <span class="insignia">Presentación y Trabajos</span>
+                <h2>Áreas de Servicio</h2>
+                <p>Haz clic sobre cualquiera de mis vinculos y podras conocer mas sobre nuestros servicios.</p>
+            </div>
+
+            <div class="rejilla-servicios">
+                <!-- Marco service.jpg -->
+                <article class="ficha-servicio">
+                    <div class="ficha-imagen">
+                        <img src="service.jpg" alt="Identidad de Servicios Técnicos" class="img-ampliable">
+                    </div>
+                    <div class="ficha-texto">
+                        <h3>Servicios Técnicos</h3>
+                        <p>Soporte técnico, mantenimiento y soluciones prácticas orientadas al cliente.</p>
+                    </div>
+                </article>
+
+                <!-- Marco drywall1.jpg -->
+                <article class="ficha-servicio">
+                    <div class="ficha-imagen">
+                        <img src="drywall1.jpg" alt="Instalación y estructuras en drywall" class="img-ampliable">
+                    </div>
+                    <div class="ficha-texto">
+                        <h3>Estructuras en Drywall</h3>
+                        <p>Tabiquería, divisiones y armados ligeros con alineación precisa.</p>
+                    </div>
+                </article>
+
+                <!-- Marco drywall2.jpg -->
+                <article class="ficha-servicio">
+                    <div class="ficha-imagen">
+                        <img src="drywall2.jpg" alt="Acabados y remodelación en drywall" class="img-ampliable">
+                    </div>
+                    <div class="ficha-texto">
+                        <h3>Acabados en Drywall</h3>
+                        <p>Terminaciones prolijas y remodelación de espacios residenciales y comerciales.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. CIERRE CON ACCIONES RÁPIDAS Y REDES SOCIALES AL FINAL -->
+        <section class="marco-tarjeta bloque-cierre" aria-label="Acciones y redes sociales">
+            <div class="acciones-rapidas">
+                <h3>Consultas y Cotizaciones</h3>
+                <p>Escríbeme por WhatsApp o copia mi correo directamente.</p>
+                <div class="botones-accion">
+                    <a href="https://wa.me/51981472591?text=Hola%20Javier,%20quisiera%20consultar%20por%20tus%20servicios%20t%C3%A9cnicos." target="_blank" rel="noopener noreferrer" class="btn-accion btn-wa">
+                        <i class="bi bi-whatsapp"></i> WhatsApp
+                    </a>
+                    <button id="btnCopiarCorreo" type="button" class="btn-accion btn-correo">
+                        <i class="bi bi-clipboard"></i> Copiar correo
+                    </button>
+                </div>
+                <span id="estadoCopia" class="estado-copia"></span>
+            </div>
+
+            <div class="separador-cierre"></div>
+
+            <div class="zona-redes">
+                <span class="subtitulo-redes">Redes Sociales</span>
+                <div class="redes-grid">
+                    <a href="https://www.youtube.com/@Jatza-f2z" target="_blank" rel="noopener noreferrer" class="btn-red red-youtube" aria-label="Ir a YouTube">
+                        <i class="bi bi-youtube"></i>
+                        <span>YouTube</span>
+                    </a>
+
+                    <a href="https://www.facebook.com/share/14xwDaKBuv5/" target="_blank" rel="noopener noreferrer" class="btn-red red-facebook" aria-label="Ir a Facebook">
+                        <i class="bi bi-facebook"></i>
+                        <span>Facebook</span>
+                    </a>
+
+                    <a href="https://www.instagram.com/javierdelcastillopayhua/" target="_blank" rel="noopener noreferrer" class="btn-red red-instagram" aria-label="Ir a Instagram">
+                        <i class="bi bi-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+
+                    <a href="https://www.tiktok.com/@jatza.del.castillo" target="_blank" rel="noopener noreferrer" class="btn-red red-tiktok" aria-label="Ir a TikTok">
+                        <i class="bi bi-tiktok"></i>
+                        <span>TikTok</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL PARA AMPLIAR IMÁGENES -->
+    <div id="visorModal" class="visor-modal">
+        <span id="cerrarVisor" class="visor-cerrar">&times;</span>
+        <img id="visorImagen" class="visor-imagen" alt="Imagen ampliada">
+        <p id="visorTexto" class="visor-texto"></p>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <p>&copy; <span id="anioActual"></span> <strong>Servicios Técnicos Profesionales</strong> — Javier Del Castillo Payhua.</p>
+        </div>
+    </footer>
+
+    <script src="Servicio.js"></script>
+</body>
+</html>
